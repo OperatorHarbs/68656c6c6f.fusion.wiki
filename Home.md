@@ -6,6 +6,10 @@ I've gone ahead and made this repo public so that I can use the wiki for free, w
 
 I plan to add some useful links for development purposes and such here at some point.
 
+For branch actions, I'm going to try following the guidance of the linked article:
+
+https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-in-git-il4
+
 # What da heck is Cosmoteer?
 
 Cosmoteer is a top-down, space-based, design/mine/upgrade shooter game that I find to be really fun. And since I've done a terrible job explaining that, you can check out the game at one of the links below:
