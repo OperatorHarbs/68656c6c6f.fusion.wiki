@@ -13,3 +13,7 @@ Cosmoteer is a top-down, space-based, design/mine/upgrade shooter game that I fi
 **Website:** https://cosmoteer.net/
 
 **Steam Link:** https://store.steampowered.com/app/799600/Cosmoteer_Starship_Architect__Commander/
+
+# What's with the weird repo name?
+
+I needed something unique, but I'll let you in on a little secret... if you convert it from Hex to ASCII, it's still not particularly creative, lol
