@@ -10,6 +10,10 @@ For branch actions, I'm going to try following the guidance of the linked articl
 
 https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-in-git-il4
 
+The below link is the official starting point for modding within the game:
+
+https://cosmoteer.wiki.gg/wiki/Modding
+
 # What da heck is Cosmoteer?
 
 Cosmoteer is a top-down, space-based, design/mine/upgrade shooter game that I find to be really fun. And since I've done a terrible job explaining that, you can check out the game at one of the links below:
