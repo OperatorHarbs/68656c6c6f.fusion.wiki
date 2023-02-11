@@ -1,0 +1,15 @@
+# Welcome to the 68656c6c6f.fusion wiki!
+
+This repository contains nothing interesting currently, but it will hopefully be a mod for Cosmoteer at some point in the future!
+
+I've gone ahead and made this repo public so that I can use the wiki for free, which I find to be helpful and/or convenient for most purposes.
+
+I plan to add some useful links for development purposes and such here at some point.
+
+# What da heck is Cosmoteer?
+
+Cosmoteer is a top-down, space-based, design/mine/upgrade shooter game that I find to be really fun. And since I've done a terrible job explaining that, you can check out the game at one of the links below:
+
+**Website:** https://cosmoteer.net/
+
+**Steam Link:** https://store.steampowered.com/app/799600/Cosmoteer_Starship_Architect__Commander/
